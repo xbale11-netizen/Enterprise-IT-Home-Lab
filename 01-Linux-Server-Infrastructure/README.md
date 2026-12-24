@@ -7,6 +7,7 @@ Deploy a dedicated headless Linux server that can be administered remotely, with
 
 ## Implemented and verified
 - Ubuntu Server 24.04.5 LTS installed on a physical desktop with an Apacer 480 GB SATA SSD and 8 GB RAM.
+- Secondary Seagate Barracuda ST500DM002 500 GB 7200 RPM HDD detected as `/dev/sdb` (465.8 GiB) on 2026-12-14. Total nominal storage: 980 GB. SMART overall assessment passed, with historical reported uncorrectable errors; not suitable as the sole copy of important data. Permanent `/data` mount not yet verified.
 - LVM-backed installation with a 100 GiB ext4 root logical volume and remaining volume-group capacity available for future allocation.
 - Ethernet network configuration managed through Netplan / systemd-networkd.
 - OpenSSH remote login tested from a Windows administration laptop.
