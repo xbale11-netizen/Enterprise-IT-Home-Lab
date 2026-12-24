@@ -25,7 +25,7 @@ This portfolio documents the deployment, networking, administration, and trouble
 |---|---|---|---|
 | HP EliteBook | Windows administration workstation; future virtualization host | 11th-gen Intel Core i5, 24 GB RAM, 500 GB SSD | 32 GB RAM is a target, not installed |
 | Dell Latitude 3410 | Planned Fedora workstation | 10th-gen Intel Core i5; 256 GB SSD previously used for Fedora | Power-on fault; proposed 16 GB RAM not verified |
-| Dell OptiPlex-class desktop | Dedicated Ubuntu Server 24.04 LTS | 8 GB RAM, Apacer 480 GB SSD | Additional network services pending |
+| Dell OptiPlex-class desktop | Dedicated Ubuntu Server 24.04 LTS | 8 GB RAM, Apacer 480 GB SSD + Seagate 500 GB HDD (980 GB nominal) | Secondary data mount and additional services pending |
 | Pentium desktop | Future lightweight Debian server | 2 GB RAM, 200 GB HDD | Debian deployment pending |
 | ZTE router | Local Ethernet/Wi-Fi network | Network hardware | Internet uplink topology varies by test |
 
